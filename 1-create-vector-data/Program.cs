@@ -5,6 +5,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.SemanticKernel;
 using Microsoft.SemanticKernel.Connectors.AzureOpenAI;
 
+
 namespace EmbeddingDemo
 {
     class Program
